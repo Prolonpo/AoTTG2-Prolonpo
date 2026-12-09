@@ -1,8 +1,8 @@
 {
     "stable": {
-        "version": "12.3.6",
-        "download_url": "https://github.com/Prolonpo/AoTTG2-Prolonpo/releases/download/V.12.3.6/Aottg2-Prolonpo_Data.zip",
-        "changelog": "Marley Update - Marley soldier, airships, and mission!"
+        "version": "17.5.25",
+        "download_url": "https://github.com/Prolonpo/AoTTG2-Prolonpo/releases/download/V17.5.25/Aottg2-Prolonpo_Data.zip",
+        "changelog": "AHSS, Blade, and Titan Rework"
     },
     "experimental": {
         "version": "15.3.43",
