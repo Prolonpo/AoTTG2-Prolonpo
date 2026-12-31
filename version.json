@@ -5,8 +5,8 @@
         "changelog": "AHSS, Blade, and Titan Rework"
     },
     "experimental": {
-        "version": "15.3.43",
-        "download_url": "https://github.com/Prolonpo/AoTTG2-Prolonpo/releases/download/V.15.3.43/Aottg2-Prolonpo_Data.zip",
+        "version": "18.2.128",
+        "download_url": "https://github.com/Prolonpo/AoTTG2-Prolonpo/releases/download/V18.2.128/Aottg2-Prolonpo_Data.zip",
         "changelog": "Test build for ranged AI Allies and nav nodes optimization"
     }
 }
